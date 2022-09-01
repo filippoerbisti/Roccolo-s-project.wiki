@@ -1,1 +1,1 @@
-footer
+Developed and created by Filippo Erbisti
