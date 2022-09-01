@@ -35,10 +35,10 @@
 <details>
 <summary style="font-size:14px">SHOP</summary>
 <p>
-<a href="https://github.com/filippoerbisti/Roccolo-s-project/wiki#">SHOP</a>
+<a href="https://github.com/filippoerbisti/Roccolo-s-project/wiki/Shop">SHOP</a>
 </p>
 <p>
-<a href="https://github.com/filippoerbisti/Roccolo-s-project/wiki#guide">SANITY.IO</a>
+<a href="https://github.com/filippoerbisti/Roccolo-s-project/wiki/Shop#">SANITY.IO</a>
 </p>
 </details>
 
